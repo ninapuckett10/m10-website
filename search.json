@@ -1,0 +1,135 @@
+[
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Home Page",
+    "section": "About Me",
+    "text": "About Me\nMy name is Nina Puckett, and I am currently studying Marketing Management at California State Polytechnic University, Pomona. I have a strong interest in marketing and promotions, and I enjoy thinking creatively to develop effective solutions to marketing challenges.\nI work well in collaborative environments, value teamwork, and enjoy learning new tools that help present ideas clearly and professionally."
+  },
+  {
+    "objectID": "index.html#career-aspiration",
+    "href": "index.html#career-aspiration",
+    "title": "Home Page",
+    "section": "Career Aspiration",
+    "text": "Career Aspiration\nMy career goal is to become a marketing manager or work in the promotions field. I want to use my creativity and marketing skills to help businesses grow, build stronger brands, and connect meaningfully with their audiences.\nI am excited to continue developing my skills and making a strong impact in the marketing industry."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Home Page",
+    "section": "Skills",
+    "text": "Skills\n\n\n\nMarketing\n\nMarketing and promotions\nCreativity and campaign planning\nTeam collaboration\nCommunication\n\n\n\n\nTechnical\n\nR\nQuarto\nData visualization\nShiny\nDashboard design"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Home Page",
+    "section": "Education",
+    "text": "Education\n\nCalifornia State Polytechnic University, Pomona\nBachelor of Science in Marketing Management\nCurrent Student"
+  },
+  {
+    "objectID": "index.html#about-this-website",
+    "href": "index.html#about-this-website",
+    "title": "Home Page",
+    "section": "About This Website",
+    "text": "About This Website\nThis website showcases what I learned in Module 10, including how to build a Quarto website, create a dashboard, and explain concepts such as Shiny Apps and Shinylive.\nIt is designed to present my work in a clear, organized, and professional way for an audience."
+  },
+  {
+    "objectID": "index.html#thank-you",
+    "href": "index.html#thank-you",
+    "title": "Home Page",
+    "section": "Thank You",
+    "text": "Thank You\nThank you for visiting my website. I look forward to continuing to grow, learning from new experiences, and connecting with opportunities in the marketing field."
+  },
+  {
+    "objectID": "shinylive.html",
+    "href": "shinylive.html",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "In Step 3, you learned about serverless Shiny Apps with “Shinylive.” What is Shinylive? Assume that you are also explaining it to your coworkers. How does it differ from the traditional Shiny app introduced in Step 2? What are the pros and cons of Shinylive in comparison with Shiny Apps?"
+  },
+  {
+    "objectID": "shinylive.html#prompt",
+    "href": "shinylive.html#prompt",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "In Step 3, you learned about serverless Shiny Apps with “Shinylive.” What is Shinylive? Assume that you are also explaining it to your coworkers. How does it differ from the traditional Shiny app introduced in Step 2? What are the pros and cons of Shinylive in comparison with Shiny Apps?"
+  },
+  {
+    "objectID": "shinylive.html#response",
+    "href": "shinylive.html#response",
+    "title": "Essay on Shinylive",
+    "section": "Response",
+    "text": "Response\n\nWhat is Shinylive?\nShinylive is a way to run Shiny applications directly in the web browser without relying on a traditional R server. This means that a user can open and interact with a Shiny-style application as part of a website without needing the usual server-based setup.\n\n\nHow Shinylive Differs from Traditional Shiny\nThe main difference between traditional Shiny and Shinylive is where the app runs.\n\nTraditional Shiny\nTraditional Shiny apps usually run on a server that has R installed. When a user interacts with the app, the server processes the request and sends updated results back to the browser.\n\n\nShinylive\nShinylive apps run directly in the browser. Instead of depending on a live R server, the interactive experience is delivered in a lighter, more portable way.\n\n\n\nMain Difference\nThe most important difference is:\n\nShiny is usually server-based\nShinylive is serverless and runs in the browser\n\nThis difference affects deployment, performance, and the kinds of projects each one is best suited for.\n\n\nPros of Shinylive\nShinylive has several advantages:\n\n1. Easier Deployment\nBecause Shinylive can be used as part of a static website, it is easier to publish on platforms that support static files.\n\n\n2. No Traditional Server Required\nShinylive reduces the need for server management, which can make publishing and sharing simpler for beginners.\n\n\n3. Good for Teaching and Demonstration\nShinylive is especially helpful for educational materials, class projects, and lightweight interactive examples.\n\n\n4. Convenient for Websites\nIt can be embedded into websites more easily, which makes it a useful option for online portfolios and reports.\n\n\n\nCons of Shinylive\nShinylive also has some limitations:\n\n1. Less Suitable for Heavy Computation\nSince the app runs in the browser, it may not perform as well for large datasets or complex calculations.\n\n\n2. Limited for Advanced Applications\nTraditional Shiny may still be better for production-level apps that need more complex server-side logic or advanced features.\n\n\n3. Browser Constraints\nBecause everything runs in the browser, the app may be more limited than a full server-based Shiny app.\n\n\n\nPros of Traditional Shiny\nTraditional Shiny still has many strengths:\n\nbetter for complex and data-heavy applications\nsupports server-side processing\nmore flexible for advanced features\nuseful for professional dashboards and larger projects\n\n\n\nCons of Traditional Shiny\nTraditional Shiny also has disadvantages:\n\nit usually requires server hosting\ndeployment can be more complicated\nsetup and maintenance may take more time\n\n\n\nWhen to Use Shinylive\nShinylive is a good choice when:\n\nthe app is lightweight\nthe goal is teaching or demonstration\nthe app needs to be embedded in a website\neasy sharing is important\n\n\n\nWhen to Use Traditional Shiny\nTraditional Shiny is a better choice when:\n\nthe app needs more processing power\nthe data is large or complex\nadvanced server-side features are required\nthe project is intended for more advanced use\n\n\n\nConclusion\nShinylive and traditional Shiny both support interactive applications in R, but they are designed for somewhat different purposes. Shinylive is convenient for lightweight, browser-based applications and easy publishing, while traditional Shiny is more powerful for advanced and server-based projects. Choosing between them depends on the needs of the project, the complexity of the app, and the intended audience."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "dashboard.html",
+    "href": "dashboard.html",
+    "title": "Dashboard",
+    "section": "",
+    "text": "There is a clear negative relationship between horsepower and MPG. Cars with higher horsepower tend to have lower fuel efficiency. Most high-MPG cars cluster at low horsepower values, suggesting lighter, less powerful engines are more efficient. The spread increases slightly at mid-range horsepower, indicating more variability in efficiency among those cars.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCars with fewer cylinders (4) have significantly higher MPG than those with more cylinders.\n8-cylinder cars consistently show the lowest fuel efficiency.\nThe difference between groups is substantial, indicating that engine size strongly impacts fuel consumption."
+  },
+  {
+    "objectID": "dashboard.html#column",
+    "href": "dashboard.html#column",
+    "title": "Dashboard",
+    "section": "",
+    "text": "There is a clear negative relationship between horsepower and MPG. Cars with higher horsepower tend to have lower fuel efficiency. Most high-MPG cars cluster at low horsepower values, suggesting lighter, less powerful engines are more efficient. The spread increases slightly at mid-range horsepower, indicating more variability in efficiency among those cars.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCars with fewer cylinders (4) have significantly higher MPG than those with more cylinders.\n8-cylinder cars consistently show the lowest fuel efficiency.\nThe difference between groups is substantial, indicating that engine size strongly impacts fuel consumption."
+  },
+  {
+    "objectID": "dashboard.html#summary",
+    "href": "dashboard.html#summary",
+    "title": "Dashboard",
+    "section": "Summary",
+    "text": "Summary\n\nValue Boxes\n\nAverage MPG 20.1\n\n\nAverage HP 146.7\n\n\nAverage Weight 3.22\n\n\n\nTables\n\nTop MPG Cars\n\nSorted in descending order of MPG\n\n\n                mpg cyl  disp  hp drat    wt  qsec vs am gear carb\nToyota Corolla 33.9   4  71.1  65 4.22 1.835 19.90  1  1    4    1\nFiat 128       32.4   4  78.7  66 4.08 2.200 19.47  1  1    4    1\nHonda Civic    30.4   4  75.7  52 4.93 1.615 18.52  1  1    4    2\nLotus Europa   30.4   4  95.1 113 3.77 1.513 16.90  1  1    5    2\nFiat X1-9      27.3   4  79.0  66 4.08 1.935 18.90  1  1    4    1\nPorsche 914-2  26.0   4 120.3  91 4.43 2.140 16.70  0  1    5    2\nMerc 240D      24.4   4 146.7  62 3.69 3.190 20.00  1  0    4    2\nDatsun 710     22.8   4 108.0  93 3.85 2.320 18.61  1  1    4    1\nMerc 230       22.8   4 140.8  95 3.92 3.150 22.90  1  0    4    2\nToyota Corona  21.5   4 120.1  97 3.70 2.465 20.01  1  0    3    1\n\n\n\n\n\nLowest MPG Cars\n\nSorted in ascending order of MPG\n\n\n                     mpg cyl  disp  hp drat    wt  qsec vs am gear carb\nCadillac Fleetwood  10.4   8 472.0 205 2.93 5.250 17.98  0  0    3    4\nLincoln Continental 10.4   8 460.0 215 3.00 5.424 17.82  0  0    3    4\nCamaro Z28          13.3   8 350.0 245 3.73 3.840 15.41  0  0    3    4\nDuster 360          14.3   8 360.0 245 3.21 3.570 15.84  0  0    3    4\nChrysler Imperial   14.7   8 440.0 230 3.23 5.345 17.42  0  0    3    4\nMaserati Bora       15.0   8 301.0 335 3.54 3.570 14.60  0  1    5    8\nMerc 450SLC         15.2   8 275.8 180 3.07 3.780 18.00  0  0    3    3\nAMC Javelin         15.2   8 304.0 150 3.15 3.435 17.30  0  0    3    2\nDodge Challenger    15.5   8 318.0 150 2.76 3.520 16.87  0  0    3    2\nFord Pantera L      15.8   8 351.0 264 4.22 3.170 14.50  0  1    5    4"
+  },
+  {
+    "objectID": "dashboard.html#overall-summary",
+    "href": "dashboard.html#overall-summary",
+    "title": "Dashboard",
+    "section": "Overall Summary",
+    "text": "Overall Summary\n\n\nThere is a strong inverse relationship between horsepower and fuel efficiency, meaning more powerful cars tend to consume more fuel.\nEngine size (cylinders) plays a major role in MPG, with 4-cylinder cars being the most efficient and 8-cylinder cars the least.\nThe data suggests that lighter, less powerful vehicles are generally more fuel-efficient, making them better for cost and fuel savings.\nOverall, both horsepower and engine configuration are key factors influencing vehicle efficiency."
+  },
+  {
+    "objectID": "shiny-apps.html",
+    "href": "shiny-apps.html",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "In Step 2, you learned how to build an interactive web app using Shiny. Let’s assume that your coworkers are interested in learning about it and assume that you are helping them. Create a lecture note that you can use to teach the person."
+  },
+  {
+    "objectID": "shiny-apps.html#what-is-a-shiny-app",
+    "href": "shiny-apps.html#what-is-a-shiny-app",
+    "title": "Essay on Shiny Apps",
+    "section": "What is a Shiny App?",
+    "text": "What is a Shiny App?\nA Shiny app is an interactive web application built using R. It allows users to interact with data and visualizations through a web browser."
+  },
+  {
+    "objectID": "shiny-apps.html#why-is-shiny-useful",
+    "href": "shiny-apps.html#why-is-shiny-useful",
+    "title": "Essay on Shiny Apps",
+    "section": "Why is Shiny useful?",
+    "text": "Why is Shiny useful?\nShiny is useful because it turns a static analysis into an interactive experience. Instead of only reading results, users can adjust inputs and immediately see updated outputs."
+  },
+  {
+    "objectID": "shiny-apps.html#main-parts-of-a-shiny-app",
+    "href": "shiny-apps.html#main-parts-of-a-shiny-app",
+    "title": "Essay on Shiny Apps",
+    "section": "Main parts of a Shiny app",
+    "text": "Main parts of a Shiny app\nA Shiny app has two main parts:\n\nUI (User Interface): what the user sees\nServer: what happens behind the scenes"
+  },
+  {
+    "objectID": "shiny-apps.html#example",
+    "href": "shiny-apps.html#example",
+    "title": "Essay on Shiny Apps",
+    "section": "Example",
+    "text": "Example\n\n#install.packages(\"shiny\")\nlibrary(shiny)\n\nui &lt;- fluidPage(\n  sliderInput(\"bins\", \"Bins\", min = 5, max = 50, value = 20),\n  plotOutput(\"hist\")\n)\n\nserver &lt;- function(input, output) {\n  output$hist &lt;- renderPlot({\n    hist(faithful$eruptions, breaks = input$bins)\n  })\n}\nshinyApp(ui = ui, server = server)\n\n\nHow This Example Works\nThis app creates a histogram based on the faithful dataset. The user can adjust the number of bins with a slider, and the histogram updates automatically. This is possible because of reactivity, which is one of the most important features of Shiny.\n\n\nWhat is Reactivity?\nReactivity means that when a user changes an input, the app automatically updates the related outputs. The page does not need to be manually refreshed. This makes the app interactive, efficient, and user-friendly.\n\n\nAdvantages of Shiny\nShiny has several strengths:\n\nBuilt in R, which makes it convenient for R users\nHelps turn data analysis into interactive applications\nUseful for sharing results with non-programmers\nSupports dynamic charts, tables, and summaries\nCan be used for dashboards, reports, and teaching materials\n\n\n\nLimitations of Shiny\nShiny also has some limitations: Many apps require a server to run complex apps can become harder to maintain performance may slow down with large data or many users deployment may require extra setup\n\n\nConclusion\nShiny is a powerful tool for building interactive web applications in R. It helps analysts communicate information more clearly by allowing users to explore data and results in real time. For coworkers and other audiences, Shiny can make reports more engaging, useful, and easier to understand."
+  }
+]

@@ -1,0 +1,70 @@
+---
+title: "Home Page"
+format:
+  html:
+    css: styles.css
+---
+
+# Welcome
+
+![](profile.jpg){width=210px fig-align="center" .profile-img}
+
+# Nina Puckett
+
+### Marketing Management Student at Cal Poly Pomona
+
+Welcome to my portfolio website. This site highlights my work, skills, and projects in marketing, dashboards, and data communication.
+:::
+
+## About Me
+
+My name is **Nina Puckett**, and I am currently studying **Marketing Management at California State Polytechnic University, Pomona**. I have a strong interest in **marketing and promotions**, and I enjoy thinking creatively to develop effective solutions to marketing challenges.
+
+I work well in collaborative environments, value teamwork, and enjoy learning new tools that help present ideas clearly and professionally.
+
+## Career Aspiration
+
+My career goal is to become a **marketing manager** or work in the **promotions field**. I want to use my creativity and marketing skills to help businesses grow, build stronger brands, and connect meaningfully with their audiences.
+
+I am excited to continue developing my skills and making a strong impact in the marketing industry.
+
+## Skills
+
+::: {.columns}
+::: {.column width="50%"}
+### Marketing
+- Marketing and promotions
+- Creativity and campaign planning
+- Team collaboration
+- Communication
+:::
+
+::: {.column width="50%"}
+### Technical
+- R
+- Quarto
+- Data visualization
+- Shiny
+- Dashboard design
+:::
+:::
+
+## Education
+
+::: {.info-box}
+**California State Polytechnic University, Pomona**  
+**Bachelor of Science in Marketing Management**  
+Current Student
+:::
+
+## About This Website
+
+This website showcases what I learned in **Module 10**, including how to build a **Quarto website**, create a **dashboard**, and explain concepts such as **Shiny Apps** and **Shinylive**.
+
+It is designed to present my work in a clear, organized, and professional way for an audience.
+
+## Thank You
+
+Thank you for visiting my website. I look forward to continuing to grow, learning from new experiences, and connecting with opportunities in the marketing field.
+
+

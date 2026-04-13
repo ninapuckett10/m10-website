@@ -1,0 +1,124 @@
+---
+title: "Dashboard"
+format: 
+  dashboard:
+    orientation: columns
+---
+
+```{r}
+#| warning: false
+#| message: false
+library(ggplot2)
+library(dplyr)
+```
+
+## Column {width="65%"}
+
+### Row {height="60%"}
+
+```{r}
+#| echo: false
+#| title: "MPG vs Horsepower"
+
+ggplot(mtcars, aes(x = hp, y = mpg)) +
+  geom_point(size = 3) +
+  labs(
+    x = "Horsepower",
+    y = "Miles Per Gallon"
+  ) +
+  theme_minimal()
+```
+
+### Interpretation
+
+::: {.card title="Key Insights"}
+There is a clear negative relationship between horsepower and MPG. Cars with higher horsepower tend to have lower fuel efficiency. Most high-MPG cars cluster at low horsepower values, suggesting lighter, less powerful engines are more efficient. The spread increases slightly at mid-range horsepower, indicating more variability in efficiency among those cars.
+:::
+
+### Row {height="40%"}
+
+```{r}
+#| echo: false
+#| title: "MPG by Cylinders"
+
+mtcars %>%
+  mutate(cyl = as.factor(cyl)) %>%
+  ggplot(aes(x = cyl, y = mpg, fill = cyl)) +
+  geom_boxplot() +
+  labs(
+    x = "Cylinders",
+    y = "Miles Per Gallon"
+  ) +
+  theme_minimal()
+```
+
+### Interpretation
+
+::: {.card title="Cylinders vs MPG Insights"}
+
+-   Cars with **fewer cylinders (4)** have significantly higher MPG than those with more cylinders.
+
+-   **8-cylinder cars** consistently show the lowest fuel efficiency.
+
+-   The difference between groups is substantial, indicating that **engine size strongly impacts fuel consumption**.
+
+:::
+
+## Summary {width="35%"}
+
+### Value Boxes {height="30%"}
+
+::: {.valuebox icon="car-front-fill" color="primary"}
+Average MPG `r round(mean(mtcars$mpg), 1)`
+:::
+
+::: {.valuebox icon="speedometer" color="secondary"}
+Average HP `r round(mean(mtcars$hp), 1)`
+:::
+
+::: {.valuebox icon="gear-fill" color="warning"}
+Average Weight `r round(mean(mtcars$wt), 2)`
+:::
+
+### Tables {.tabset height="70%"}
+
+#### Top MPG Cars
+
+::: {.card title="Top MPG Cars"}
+Sorted in descending order of MPG
+
+```{r}
+#| echo: false
+mtcars %>%
+  arrange(desc(mpg)) %>%
+  head(10)
+```
+:::
+
+#### Lowest MPG Cars
+
+::: {.card title="Lowest MPG Cars"}
+Sorted in ascending order of MPG
+
+```{r}
+#| echo: false
+mtcars %>%
+  arrange(mpg) %>%
+  head(10)
+```
+
+:::
+
+## Overall Summary {height=25%}
+
+::: {.card title="Dashboard Summary"}
+
+- There is a strong **inverse relationship between horsepower and fuel efficiency**, meaning more powerful cars tend to consume more fuel.
+
+- **Engine size (cylinders)** plays a major role in MPG, with 4-cylinder cars being the most efficient and 8-cylinder cars the least.
+
+- The data suggests that **lighter, less powerful vehicles are generally more fuel-efficient**, making them better for cost and fuel savings.
+
+- Overall, both horsepower and engine configuration are key factors influencing vehicle efficiency.
+
+:::

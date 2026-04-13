@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Nina Puckett"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home Page
+      - href: dashboard.qmd
+        text: Dashboard
+      - href: shiny-apps.qmd
+        text: Essay on Shiny Apps
+      - href: shinylive.qmd
+        text: Essay on Shinylive
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    page-layout: full
+
+editor:
+  mode: visual
